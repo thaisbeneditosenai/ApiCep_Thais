@@ -1,0 +1,17 @@
+body{
+    background-color: rosybrown;
+}
+
+form div{
+    margin-bottom: 10px;
+}
+
+label{
+    display: inline-block;
+    width: 100px;
+}
+
+input[type="text"]{
+    padding: 5px;
+    width: 200px;
+}
